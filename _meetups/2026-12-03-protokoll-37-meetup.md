@@ -9,6 +9,8 @@ categories: [Blog]
 
 Am Mittwoch, 25. November um 18 Uhr haben wir uns zum 37. Podcast-Meetup im Eventraum der WZ im Mediaquarter St. Marx getroffen – danke an das Team des Innolab für den Raum! Auf dem Programm standen zwei Lightning-Talks, eine Vorstellungsrunde und Vernetzung bei Snacks und Getränken.
 
+<img src="{{ site.url }}/img/podcasterei-37.jpeg" style="max-width: 100%" alt="Meetup-Teilnehmende sitzen in einem Konferenzraum um einen U-foermigen Tisch">
+
 # 🧎‍♀️ Wie gelingt ein Narrativ-Podcast wie “Kniefall”?
 
 **Tatjana Lukáš** (Gründerin von [Happy House Media](https://happyhousemedia.wien/) und jetzt fjum-Geschäftsführerin) und **Manon Soukoup** (Happy House Media-Geschäftsführerin und Gründerin von [kulturknistern](https://kulturknistern.at/)) erzählten über die Produktion des Podcasts [Kniefall – Die Radikalisierung der Karin Kneissl](https://datum.at/podcasts-kategorie/kniefall/), den sie mit DATUM umgesetzt haben. Die Recherche stammte vom Team des Magazins – Elisalex Henckel-Donnersmarck, Paul Koren und Thomas Winkelmüller – Kata Bitowt war für Schnitt und Sounddesign zuständig, Tatjana selbst für die Produktion. 
